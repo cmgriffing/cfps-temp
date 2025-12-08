@@ -1,6 +1,5 @@
 {
-  "id": "conference_01jxdymdbtfqf9bw43jkngmqj6",
-  "name": "RenderATL",
+  "name": "RenderATL 2025",
   "url": "https://renderatl.com",
   "startDate": "06/11/2025",
   "endDate": "06/13/2025",
@@ -14,5 +13,6 @@
       "id": "talk_01jxp2qp3ffk5td0s4k9sdhq0s",
       "status": "declined"
     }
-  ]
+  ],
+  "id": "conference_01jxdymdbtfqf9bw43jkngmqj6"
 }

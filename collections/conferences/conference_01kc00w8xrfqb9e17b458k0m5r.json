@@ -1,6 +1,5 @@
 {
-  "id": "conference_01kc00w8xrfqb9e17b458k0m5r",
-  "name": "React Miami",
+  "name": "React Miami 2026",
   "url": "https://www.reactmiami.com/",
   "startDate": "04/23/2026",
   "endDate": "04/24/2026",
@@ -9,5 +8,6 @@
   "cfpStartDate": "",
   "cfpEndDate": "12/18/2025",
   "cfpUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfTJCfR76IFMOGQ3sDjJcnTZpfzh1q4h-hEHKh3UOpnm34_Yw/viewform",
-  "proposedTalks": []
+  "proposedTalks": [],
+  "id": "conference_01kc00w8xrfqb9e17b458k0m5r"
 }

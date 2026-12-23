@@ -1,0 +1,7 @@
+{
+  "id": "talk_01mag4mnkwexwv3r0agfgx0p7b",
+  "title": "The Age of Small and Micro Models",
+  "description": "LLMs are great at general tasks. You can turn them loose on such a wide variety of problems and get pretty good results most of the time. In many cases, they even give exceptional results. But they are huge. You aren't going to run them in something like an AWS Lambda or on your phone directly. Now, there is a new wave of tiny models capable of completing tasks that LLMs might be overkill for. Some models are even better than LLMs at specifically trained tasks. In this talk, we'll cover the types of tiny models available, what their use cases could be, and how you could even start training your own ad-hoc models for your unique use-cases.",
+  "outline": "- Intro\n- What do I mean by \"small and micro models\"? (sub-3B parameter models)\n- Small Language Models\n  - Apple's Foundation Models\n  - Needle, LFM, and other\n- BERT and other traditional classifiers\n- Decision Models like Jev\n- NitroGen (gaming specific action model)\n- Hierarchical Reasoning Models (my favorite)\n  - An anecdote of my own specially-trained HRMs and the process",
+  "idealDurationMinutes": 20
+}

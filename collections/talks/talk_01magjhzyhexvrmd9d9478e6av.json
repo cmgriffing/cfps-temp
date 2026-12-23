@@ -1,0 +1,7 @@
+{
+  "id": "talk_01magjhzyhexvrmd9d9478e6av",
+  "title": "The React Compiler Might Be Silently Skipping Your Components",
+  "description": "We built an ADE called Kepler using React and Electron and there are a lot of parts of that kind of UI that can kill your app's performance like streaming AI responses, invisible background work, and complex chat interfaces. Many developers rely on the React compiler to make the right decisions about what to memoize and how to optimize rendering. However, there are some subtle things you might be doing that cause the react compiler to bail out of optimizations. This talk will highlight what can cause that, how you can measure it, and how you can write tests that prevent it creeping back into the codebase.",
+  "outline": "- Intro\n- Demo of a laggy application. (showing profiler)\n- Explain what the React compiler does\n- Examples of compiler bailout triggers\n- Fixes for those triggers\n- Writing the compiler coverage test\n- Recommendations and takeaways",
+  "idealDurationMinutes": 20
+}

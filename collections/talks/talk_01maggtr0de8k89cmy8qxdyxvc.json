@@ -1,0 +1,7 @@
+{
+  "id": "talk_01maggtr0de8k89cmy8qxdyxvc",
+  "title": "Building Interactive MCP Apps with React",
+  "description": "More and more work is being done through chat interfaces these days. Maybe that's your ADE that interacts with your coding harnesses under the hood. Maybe it's just through a web interface like chatgpt.com for non-coders. In many cases, text is all you need, but sometimes ",
+  "outline": "- Intro\n- Why MCP Apps?\n- How MCP Apps work?\n- Building them within an existing CLI\n- Making it interactive (MCP Apps SDK)\n- Code Walkthrough\n- Supporting different MCP Hosts",
+  "idealDurationMinutes": 20
+}

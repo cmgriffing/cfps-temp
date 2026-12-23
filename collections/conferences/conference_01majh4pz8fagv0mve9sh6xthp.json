@@ -9,5 +9,10 @@
   "cfpStartDate": "12/01/2026",
   "cfpEndDate": "04/30/2027",
   "cfpUrl": "https://sessionize.com/commit-your-code-2027/",
-  "proposedTalks": []
+  "proposedTalks": [
+    {
+      "id": "talk_01mag7njtfexwv3r0hvxqrgt1c",
+      "status": "pending"
+    }
+  ]
 }

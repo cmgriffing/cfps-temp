@@ -9,5 +9,10 @@
   "cfpStartDate": "12/01/2026",
   "cfpEndDate": "02/01/2027",
   "cfpUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdvdb_HsJ3WO35_SnOxw509iwWrPEhBR51cpJAZTHxKIbipLA/viewform",
-  "proposedTalks": []
+  "proposedTalks": [
+    {
+      "id": "talk_01mag4mnkwexwv3r0agfgx0p7b",
+      "status": "pending"
+    }
+  ]
 }

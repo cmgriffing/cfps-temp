@@ -1,0 +1,7 @@
+{
+  "id": "talk_01mag7njtfexwv3r0hvxqrgt1c",
+  "title": "Typesafe Data Handling for Data-Heavy Apps",
+  "description": "TypeScript has a new feature called \"Content Mappers\". The inspiration for this feature stems from wanting to support the Volar API that enhanced an IDE's ability to consume and author framework-specific files like .vue, .astro, .mdx, and more. But, that's not all the content mapping API can support. As a plugin API for TypeScript, you can associate file extensions with specific mappings that give you full type safety when doing things like importing SQL, TOML, YAML, CSV, and more. In this talk, we'll go over how the Content Mapper API works, some simple examples of how to use it, and some of the libraries and tools people have built with it already.",
+  "outline": "- Intro\n- The Inspiration\n  - Volar\n- The Content Mapping API\n  - The Gist\n    - Takes in a file and creates a virtual JS file/object representing the data\n  - Diagnostics (How editors show errors/warnings)\n  - The top-level Mapper\n- The anatomy of an example Mapper: .ini\n- Tools built using the API\n- A starter kit to build your own",
+  "idealDurationMinutes": 20
+}

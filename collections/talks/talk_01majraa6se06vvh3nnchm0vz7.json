@@ -1,0 +1,7 @@
+{
+  "id": "talk_01majraa6se06vvh3nnchm0vz7",
+  "title": "Building My Own Atproto Turbostream",
+  "description": "Atproto, or the AT Protocol, is the distributed system that powers BlueSky and many other distributed applications. Think of BlueSky as just the example implementation. It's an open protocol by default and you can listen to every message from the network using a simple WebSocket. But, that data stream is binary encoded and consists of only the core information. If you want extra metadata like user profile images, replies, etc, you need to fetch from the API which has rate limits to work within. For a side project I'm building, I needed to do just that for every BlueSky message over the wire. This talk is about how I made that happen while taking inspiration from an existing implementation but making sure I didn't cheat with extra API keys like they did. We'll explore how I used Rust and some agents to optimize the throughput and maintain higher availability at the same time.",
+  "outline": "- Intro\n- Explanation of Atproto\n  - How to listen to messages\n  - Raw firehose\n  - Jetstream (JSON)\n  - Pre-existing Graze.social turbostream (hydrated metadata)\n- Why I forked it\n- Why I chose Rust\n- How I measured success\n- How I optimized it\n- Takeaways",
+  "idealDurationMinutes": 20
+}

@@ -1,0 +1,7 @@
+{
+  "id": "talk_01majsjj9he8n9qneyqt5448fk",
+  "title": "Formal Verification Isn't a Silver Bullet",
+  "description": "There is a lot of noise going around about \"Formal Verification\". This talk will aim to explain and define what that means, how it's useful, how you can do your own formal verification, and also why it won't be a solution to all software problems despite what people on social media would have you believe. Just like 100% unit-test coverage, it will give you assurances about the code you have written, but it can't tell you if you wrote all the code that does what you intended. Does that mean we should disregard it? No. It just means we should be aware of the pitfalls.",
+  "outline": "- Intro\n- What is Formal Verification?\n- Ways to formally verify code and specs\n  - Lean\n  - TLA\n  - others\n- Small examples\n- Why it isn't bulletproof\n- Examples of flaws in formally verified code/specs",
+  "idealDurationMinutes": 20
+}

@@ -9,5 +9,10 @@
   "cfpStartDate": "12/01/2026",
   "cfpEndDate": "12/23/2026",
   "cfpUrl": "https://sessionize.com/nebraska-code-2027",
-  "proposedTalks": []
+  "proposedTalks": [
+    {
+      "id": "talk_01majraa6se06vvh3nnchm0vz7",
+      "status": "pending"
+    }
+  ]
 }
